@@ -10,21 +10,18 @@
 				theme: {
 					extend: {
 						dropShadow: {
-							planets: '0 10px 5px rgba(0, 0, 0, 0.70)'
+							planets: "0 10px 5px rgba(0, 0, 0, 0.70)"
 						}
 					},
 					colors: {
-						'darkCL': '#1B1D1B',
-						'light-dark': '#242424',
-						'cianCL': '#86FDE8',
-						'greenCL': '#05F04B',
-						'white': '#FFFFFF'
-					},
-					fontSize: {
-						default: '1.125rem'
+						darkCL: "#1B1D1B",
+						"light-dark": "#242424",
+						cianCL: "#86FDE8",
+						greenCL: "#05F04B",
+						white: "#FFFFFF"
 					},
 					fontFamily: {
-						serif: ['Tahoma', 'Verdana', 'Arial']
+						serif: ["Tahoma", "Verdana", "Arial"]
 					}
 				}
 			};
@@ -201,157 +198,157 @@
 		<script>
 			const cardData = [
 				{
-					image: './img/mercurio-removebg-preview.png',
-					alt: 'Image of Mercury in a cartoon style.',
-					id: 'Mercury',
+					image: "./img/mercurio-removebg-preview.png",
+					alt: "Image of Mercury in a cartoon style.",
+					id: "Mercury",
 					arialabel:
-						'Card with the description of the planet Mercury.',
-					title: 'Card with the description of the planet Mercury',
+						"Card with the description of the planet Mercury.",
+					title: "Card with the description of the planet Mercury",
 					tooltipText:
-						'Card with the description of the planet Mercury'
+						"Card with the description of the planet Mercury"
 				},
 				{
-					image: './img/venus.png',
-					alt: 'Image of venus in a cartoon style.',
-					id: 'Venus',
-					arialabel: 'Card with the description of the planet Venus.',
-					title: 'Card with the description of the planet Venus.',
+					image: "./img/venus.png",
+					alt: "Image of venus in a cartoon style.",
+					id: "Venus",
+					arialabel: "Card with the description of the planet Venus.",
+					title: "Card with the description of the planet Venus.",
 					tooltipText:
-						'Card with the description of the planet Venus.'
+						"Card with the description of the planet Venus."
 				},
 				{
-					image: './img/terra.webp',
-					alt: 'Image of Earth in a cartoon style.',
-					id: 'Earth',
-					arialabel: 'Card with the description of the planet Earth.',
-					title: 'Card with the description of the planet Earth.',
+					image: "./img/terra.webp",
+					alt: "Image of Earth in a cartoon style.",
+					id: "Earth",
+					arialabel: "Card with the description of the planet Earth.",
+					title: "Card with the description of the planet Earth.",
 					tooltipText:
-						'Card with the description of the planet Earth.'
+						"Card with the description of the planet Earth."
 				},
 				{
-					image: './img/Mars.png',
-					alt: 'Image of Mars in a cartoon style.',
-					id: 'Mars',
-					arialabel: 'Card with the description of the planet Mars.',
-					title: 'Card with the description of the planet Mars.',
-					tooltipText: 'Card with the description of the planet Mars.'
+					image: "./img/Mars.png",
+					alt: "Image of Mars in a cartoon style.",
+					id: "Mars",
+					arialabel: "Card with the description of the planet Mars.",
+					title: "Card with the description of the planet Mars.",
+					tooltipText: "Card with the description of the planet Mars."
 				},
 				{
-					image: './img/saturn.png',
-					alt: 'Image of Saturn in a cartoon style.',
-					id: 'Saturn',
+					image: "./img/saturn.png",
+					alt: "Image of Saturn in a cartoon style.",
+					id: "Saturn",
 					arialabel:
-						'Card with the description of the planet Saturn.',
-					title: 'Card with the description of the planet Saturn.',
+						"Card with the description of the planet Saturn.",
+					title: "Card with the description of the planet Saturn.",
 					tooltipText:
-						'Card with the description of the planet Saturn.'
+						"Card with the description of the planet Saturn."
 				},
 				{
-					image: './img/jupiter.png',
-					alt: 'Image of Jupiter in a cartoon style.',
-					id: 'Jupiter',
+					image: "./img/jupiter.png",
+					alt: "Image of Jupiter in a cartoon style.",
+					id: "Jupiter",
 					arialabel:
-						'Card with the description of the planet Jupiter.',
-					title: 'Card with the description of the planet Jupiter.',
+						"Card with the description of the planet Jupiter.",
+					title: "Card with the description of the planet Jupiter.",
 					tooltipText:
-						'Card with the description of the planet Jupiter.'
+						"Card with the description of the planet Jupiter."
 				},
 				{
-					image: './img/uranus-removebg-preview.png',
-					alt: 'Image of Uranus in a cartoon style.',
-					id: 'Uranus',
+					image: "./img/uranus-removebg-preview.png",
+					alt: "Image of Uranus in a cartoon style.",
+					id: "Uranus",
 					arialabel:
-						'Card with the description of the planet Uranus.',
-					title: 'Card with the description of the planet Uranus.',
+						"Card with the description of the planet Uranus.",
+					title: "Card with the description of the planet Uranus.",
 					tooltipText:
-						'Card with the description of the planet Uranus.'
+						"Card with the description of the planet Uranus."
 				},
 				{
-					image: './img/Neptune.png',
-					alt: 'Image of Neptune in a cartoon style.',
-					id: 'Neptune',
+					image: "./img/Neptune.png",
+					alt: "Image of Neptune in a cartoon style.",
+					id: "Neptune",
 					arialabel:
-						'Card with the description of the planet Neptune.',
-					title: 'Card with the description of the planet Neptune.',
+						"Card with the description of the planet Neptune.",
+					title: "Card with the description of the planet Neptune.",
 					tooltipText:
-						'Card with the description of the planet Neptune.'
+						"Card with the description of the planet Neptune."
 				}
 			];
 
-			const container = document.getElementById('cards-container');
+			const container = document.getElementById("cards-container");
 			cardData.forEach((data) => {
 				// wrapper for card and tooltip
-				const wrapper = document.createElement('div');
+				const wrapper = document.createElement("div");
 				wrapper.classList.add(
-					'relative',
-					'group',
-					'm-4',
-					'focus-within:ring-2',
-					'focus-within:ring-blue-500'
+					"relative",
+					"group",
+					"m-4",
+					"focus-within:ring-2",
+					"focus-within:ring-blue-500"
 				);
 
 				// Card element
-				const card = document.createElement('div');
+				const card = document.createElement("div");
 				card.classList.add(
-					'h-[500px]',
-					'w-[300px]',
-					'mx-auto',
-					'mt-24',
-					'relative',
-					'z-10',
-					'rounded-lg',
-					'bg-gradient-to-b',
-					'from-gray-800',
-					'to-gray-900',
-					'shadow-md',
-					'transition',
-					'duration-300',
-					'hover:scale-105',
-					'focus:outline-none',
-					'focus:ring-2',
-					'focus:ring-blue-500'
+					"h-[500px]",
+					"w-[300px]",
+					"mx-auto",
+					"mt-24",
+					"relative",
+					"z-10",
+					"rounded-lg",
+					"bg-gradient-to-b",
+					"from-gray-800",
+					"to-gray-900",
+					"shadow-md",
+					"transition",
+					"duration-300",
+					"hover:scale-105",
+					"focus:outline-none",
+					"focus:ring-2",
+					"focus:ring-blue-500"
 				);
 				card.id = data.id;
-				card.setAttribute('aria-label', data.arialabel);
+				card.setAttribute("aria-label", data.arialabel);
 				// tab focused
-				card.setAttribute('tabindex', '0');
-				card.setAttribute('title', data.title);
+				card.setAttribute("tabindex", "0");
+				card.setAttribute("title", data.title);
 
 				// Image element
-				const img = document.createElement('img');
+				const img = document.createElement("img");
 				img.src = data.image;
 				img.alt = data.alt;
 				img.classList.add(
-					'w-[14.75rem]',
-					'h-[14.75rem]',
-					'drop-shadow-planets',
-					'mx-auto',
-					'z-10'
+					"w-[14.75rem]",
+					"h-[14.75rem]",
+					"drop-shadow-planets",
+					"mx-auto",
+					"z-10"
 				);
 
 				//Card Description div
-				const cardDescriptionDiv = document.createElement('div');
+				const cardDescriptionDiv = document.createElement("div");
 				cardDescriptionDiv.classList.add(
-					'from-dark',
-					'to-light-dark',
-					'rounded-lg',
-					'bg-gradient-to-b',
-					'shadow-lg',
-					'max-h-[500px]',
-					'w-full',
-					'flex',
-					'flex-column',
-					'overflow-y-auto',
-					'transition',
-					'duration-300'
+					"from-dark",
+					"to-light-dark",
+					"rounded-lg",
+					"bg-gradient-to-b",
+					"shadow-lg",
+					"max-h-[500px]",
+					"w-full",
+					"flex",
+					"flex-column",
+					"overflow-y-auto",
+					"transition",
+					"duration-300"
 				);
 
-				const cardDescriptionParagraph = document.createElement('p');
+				const cardDescriptionParagraph = document.createElement("p");
 				cardDescriptionParagraph.classList.add(
-					'text-greenCL',
-					'text-left',
-					'font-semibold',
-					'p-8'
+					"text-greenCL",
+					"text-left",
+					"font-semibold",
+					"p-8"
 				);
 				cardDescriptionParagraph.innerText = `Lorem ipsum dolor sit amet consectetur.
 Augue commodo at a gravida ipsum netus est amet dolor. Tempus proin diam
@@ -360,26 +357,26 @@ mauris sed a molestie senectus enim donec.`;
 				cardDescriptionDiv.appendChild(cardDescriptionParagraph);
 
 				// Tooltip
-				const tooltip = document.createElement('div');
+				const tooltip = document.createElement("div");
 				tooltip.classList.add(
-					'relative',
-					'invisible',
-					'opacity-0',
-					'group-hover:visible',
-					'group-hover:opacity-100',
-					'focus:visible',
-					'transition',
-					'duration-300',
-					'bg-gray-800',
-					'text-white',
-					'text-sm',
-					'py-2',
-					'px-4',
-					'rounded',
-					'bottom-full',
-					'left-1/2',
-					'-translate-x-1/2',
-					'mt-10'
+					"relative",
+					"invisible",
+					"opacity-0",
+					"group-hover:visible",
+					"group-hover:opacity-100",
+					"focus:visible",
+					"transition",
+					"duration-300",
+					"bg-gray-800",
+					"text-white",
+					"text-sm",
+					"py-2",
+					"px-4",
+					"rounded",
+					"bottom-full",
+					"left-1/2",
+					"-translate-x-1/2",
+					"mt-10"
 				);
 				tooltip.innerText = data.tooltipText;
 				//________________
@@ -390,16 +387,16 @@ mauris sed a molestie senectus enim donec.`;
 
 				container.appendChild(wrapper);
 			});
-			const menuBtn = document.getElementById('menu-btn');
-			const menu = document.getElementById('menu');
-			const menuIcon = document.getElementById('menu-icon');
+			const menuBtn = document.getElementById("menu-btn");
+			const menu = document.getElementById("menu");
+			const menuIcon = document.getElementById("menu-icon");
 
-			menuBtn.addEventListener('click', () => {
+			menuBtn.addEventListener("click", () => {
 				// Menu visibility
-				menu.classList.toggle('hidden');
+				menu.classList.toggle("hidden");
 
 				// change hamburguer
-				menuIcon.innerHTML = menu.classList.contains('hidden')
+				menuIcon.innerHTML = menu.classList.contains("hidden")
 					? '<path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16m-7 6h7" />'
 					: '<path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />';
 			});
