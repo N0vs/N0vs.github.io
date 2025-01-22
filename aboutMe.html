@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<script src="https://cdn.tailwindcss.com"></script>
+		<title>06 Iann Bivar</title>
+		<script>
+			// Extend Tailwind Configuration
+			tailwind.config = {
+				theme: {
+					colors: {
+						darkCL: "#1B1D1B",
+						"darkCL-0": "#242424",
+						"darkCL-100": "#363030",
+						cianCL: "#86FDE8",
+						greenCL: "#05F04B",
+						red: "#F7364D",
+						white: "#FFFFFF"
+					},
+					fontFamily: {
+						serif: ["Tahoma", "Verdana", "Arial"]
+					}
+				}
+			};
+		</script>
+	</head>
+	<body class="p-0 m-0 text-base font-serif font bg-darkCL">
+		<main class="h-full">
+			<!--Personal Card-->
+			<div
+				class="h-[600px] w-[80%] mx-auto flex items-center justify-center bg-cianCl">
+				<div
+					class="relative h-[500px] w-full flex flex-row gap-2 bg-gradient-to-b from-darkCL to-darkCL-100 rounded-lg hover:outline-none hover:ring hover:ring-light-cian hover:ring-offset-2 hover:ring-offset-dark transition duration-50">
+					<div class="h-[80px] w-[80px] ml-4 rounded-full bg-gradient-to-l0 from-darkCL to-darkCL-100"></div>
+					<p class="text-red"></p>
+				</div>
+			</div>
+		</main>
+	</body>
+</html>
