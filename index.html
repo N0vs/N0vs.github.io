@@ -10,20 +10,20 @@
 				theme: {
 					extend: {
 						dropShadow: {
-							planets: "0 10px 5px rgba(0, 0, 0, 0.70)"
-						}
+							planets: "0 10px 5px rgba(0, 0, 0, 0.70)",
+						},
 					},
 					colors: {
 						darkCL: "#1B1D1B",
 						"light-dark": "#242424",
 						cianCL: "#86FDE8",
 						greenCL: "#05F04B",
-						white: "#FFFFFF"
+						white: "#FFFFFF",
 					},
 					fontFamily: {
-						serif: ["Tahoma", "Verdana", "Arial"]
-					}
-				}
+						serif: ["Tahoma", "Verdana", "Arial"],
+					},
+				},
 			};
 		</script>
 		<title>06 Iann Biar</title>
@@ -63,65 +63,49 @@
 							class="flex flex-col md:flex-row md:items-center md:gap-4 p-4 md:p-0">
 							<li>
 								<a
-									href="#Mercury"
+									href="#Plutao"
 									class="block text-greenCL hover:text-blue-500 focus:outline-none focus:ring focus:ring-light-cian focus:ring-offset-2 focus:ring-offset-dark transition duration-300"
-									aria-label="Link that Redirects user to the Mecury Card.">
-									Mercury
+									aria-label="Link que redireciona o usuário para o card de Mercúrio.">
+									Plutão
 								</a>
 							</li>
 							<li>
 								<a
 									href="#Venus"
 									class="block text-greenCL hover:text-blue-500 focus:outline-none focus:ring focus:ring-light-cian focus:ring-offset-2 focus:ring-offset-dark transition duration-300"
-									aria-label="Link that Redirects user to the Venus Card.">
-									Venus
+									aria-label="Link que redireciona o usuário para o card de Vênus.">
+									Vênus
 								</a>
 							</li>
 							<li>
 								<a
-									href="#Earth"
+									href="#Terra"
 									class="block text-greenCL hover:text-blue-500 focus:outline-none focus:ring focus:ring-light-cian focus:ring-offset-2 focus:ring-offset-dark transition duration-300"
-									aria-label="Link that Redirects user to the Earth Card.">
-									Earth
+									aria-label="Link que redireciona o usuário para o card da Terra.">
+									Terra
 								</a>
 							</li>
 							<li>
 								<a
-									href="#Mars"
+									href="#Marte"
 									class="block text-greenCL hover:text-blue-500 focus:outline-none focus:ring focus:ring-light-cian focus:ring-offset-2 focus:ring-offset-dark transition duration-300"
-									aria-label="Link that Redirects user to the Mars Card.">
-									Mars
+									aria-label="Link que redireciona o usuário para o card de Marte.">
+									Marte
 								</a>
 							</li>
 							<li>
 								<a
 									href="#Jupiter"
 									class="block text-greenCL hover:text-blue-500 focus:outline-none focus:ring focus:ring-light-cian focus:ring-offset-2 focus:ring-offset-dark transition duration-300"
-									aria-label="Link that Redirects user to the Jupiter Card.">
-									Jupiter
+									aria-label="Link que redireciona o usuário para o card de Júpiter.">
+									Júpiter
 								</a>
 							</li>
 							<li>
 								<a
-									href="#Saturn"
+									href="#Saturno"
 									class="block text-greenCL hover:text-blue-500 focus:outline-none focus:ring focus:ring-light-cian focus:ring-offset-2 focus:ring-offset-dark transition duration-300">
-									Saturn
-								</a>
-							</li>
-							<li>
-								<a
-									href="#Uranus"
-									class="block text-greenCL hover:text-blue-500 focus:outline-none focus:ring focus:ring-light-cian focus:ring-offset-2 focus:ring-offset-dark transition duration-300"
-									aria-label="Link that Redirects user to the Uranus Card.">
-									Uranus
-								</a>
-							</li>
-							<li>
-								<a
-									href="#Neptune"
-									class="block text-greenCL hover:text-blue-500 focus:outline-none focus:ring focus:ring-light-cian focus:ring-offset-2 focus:ring-offset-dark transition duration-300"
-									aria-label="Link that Redirects user to the Neptune Card.">
-									Neptune
+									Saturno
 								</a>
 							</li>
 						</ul>
@@ -130,11 +114,57 @@
 			</header>
 			<main
 				aria-label="Body of the page, cars with image of planets and some descriptions will appear.">
-				<div class="flex flex-column gap-4">
+				<div class="flex flex-col gap-4">
+					<div
+						class="flex flex-col sm:flex-row items-center gap-4 p-4 bg-gray-100 rounded-lg shadow-md max-w-lg mx-auto mb-6 transition-transform transform hover:scale-105 focus-within:scale-105 hover:shadow-lg focus-within:shadow-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 cursor-pointer text-greenCL"
+						tabindex="0"
+						role="button"
+						aria-label="Profile">
+						<img
+							src="./img/perfil.jpg"
+							alt="Profile picture"
+							class="w-20 h-20 rounded-full border-2 border-gray-300 object-cover" />
+						<div class="text-center sm:text-left">
+							<h3 class="text-lg font-semibold text-gray-800">
+								Iann Bivar
+							</h3>
+							<p class="text-sm text-gray-600">
+								Olá, tenho 19 anos e sou um programador e vou
+								mostrar algumas músicas de um cantor, que gosto,
+								chamado Vmz do albúm:"Sistema Solar".
+							</p>
+						</div>
+					</div>
 					<div
 						class="flex flex-wrap justify-center gap-6"
 						id="cards-container">
 						<!-- cards -->
+					</div>
+					<div
+						class="bg-white mt-20 shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition-all duration-300 focus-within:ring-2 focus-within:ring-indigo-500 focus-within:outline-none max-w-6xl w-full mx-auto p-4"
+						tabindex="0"
+						aria-label="Card de vídeo do YouTube com legendas">
+						<!-- Youtube -->
+						<div
+							class="relative w-full"
+							style="padding-bottom: 56.25%">
+							<iframe
+								class="absolute inset-0 w-full h-full"
+								src="https://www.youtube.com/embed/7lTfFw0QgFY?list=PLX2SV1dRtv0icv3y6YPpMpQay919K0pjp&index=6&cc_load_policy=1&mute=1"
+								title="Video do YouTube"
+								allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+								allowfullscreen
+								style="filter: brightness(40%)"></iframe>
+						</div>
+						<div class="px-4 py-2">
+							<h2 class="text-lg font-semibold text-gray-800">
+								Vmz - Vênus
+							</h2>
+							<p class="text-sm text-gray-600">
+								ATENÇÃO - fortes flashes, luminosidade
+								diminuida.
+							</p>
+						</div>
 					</div>
 				</div>
 			</main>
@@ -198,86 +228,65 @@
 		<script>
 			const cardData = [
 				{
-					image: "./img/mercurio-removebg-preview.png",
-					alt: "Image of Mercury in a cartoon style.",
-					id: "Mercury",
-					arialabel:
-						"Card with the description of the planet Mercury.",
-					title: "Card with the description of the planet Mercury",
+					image: "./img/jupiter.png",
+					alt: "Imagem de cartoon de Júpiter",
+					id: "Jupiter",
+					arialabel: "Card com a descrição da música Júpiter.",
+					title: "Júpiter - VMZ",
 					tooltipText:
-						"Card with the description of the planet Mercury"
+						"Júpiter é uma faixa com elementos de rap e trap, abordando temas de ambição e a busca pelo sucesso, comparando com a grandeza do planeta Júpiter.",
 				},
 				{
-					image: "./img/venus.png",
-					alt: "Image of venus in a cartoon style.",
-					id: "Venus",
-					arialabel: "Card with the description of the planet Venus.",
-					title: "Card with the description of the planet Venus.",
+					image: "./img/plutao-removebg-preview.png",
+					alt: "Imagem de cartoon de Plutão",
+					id: "Plutao",
+					arialabel: "Card com a descrição da música Plutão.",
+					title: "Plutão - VMZ",
 					tooltipText:
-						"Card with the description of the planet Venus."
-				},
-				{
-					image: "./img/terra.webp",
-					alt: "Image of Earth in a cartoon style.",
-					id: "Earth",
-					arialabel: "Card with the description of the planet Earth.",
-					title: "Card with the description of the planet Earth.",
-					tooltipText:
-						"Card with the description of the planet Earth."
-				},
-				{
-					image: "./img/Mars.png",
-					alt: "Image of Mars in a cartoon style.",
-					id: "Mars",
-					arialabel: "Card with the description of the planet Mars.",
-					title: "Card with the description of the planet Mars.",
-					tooltipText: "Card with the description of the planet Mars."
+						"Plutão traz uma vibe introspectiva, com influências de rap alternativo, refletindo sobre sentimentos de exclusão e a solidão no processo de crescimento pessoal.",
 				},
 				{
 					image: "./img/saturn.png",
-					alt: "Image of Saturn in a cartoon style.",
-					id: "Saturn",
-					arialabel:
-						"Card with the description of the planet Saturn.",
-					title: "Card with the description of the planet Saturn.",
+					alt: "Imagem de cartoon de Saturno",
+					id: "Saturno",
+					arialabel: "Card com a descrição da música Saturno.",
+					title: "Saturno - VMZ",
 					tooltipText:
-						"Card with the description of the planet Saturn."
+						"Saturno traz uma sonoridade mais densa e energética, explorando temas de superação, responsabilidade e os desafios que a vida impõe.",
 				},
 				{
-					image: "./img/jupiter.png",
-					alt: "Image of Jupiter in a cartoon style.",
-					id: "Jupiter",
-					arialabel:
-						"Card with the description of the planet Jupiter.",
-					title: "Card with the description of the planet Jupiter.",
+					image: "./img/venus.png",
+					alt: "Imagem de cartoon de Vênus",
+					id: "Venus",
+					arialabel: "Card com a descrição da música Vênus.",
+					title: "Vênus - VMZ",
 					tooltipText:
-						"Card with the description of the planet Jupiter."
+						"Vênus é uma música romântica com influências de R&B e trap, abordando relações amorosas, dúvidas e a busca por equilíbrio entre amor e dor.",
 				},
 				{
-					image: "./img/uranus-removebg-preview.png",
-					alt: "Image of Uranus in a cartoon style.",
-					id: "Uranus",
-					arialabel:
-						"Card with the description of the planet Uranus.",
-					title: "Card with the description of the planet Uranus.",
+					image: "./img/terra.webp",
+					alt: "Imagem de cartoon de Terra",
+					id: "Terra",
+					arialabel: "Card com a descrição da música Terra.",
+					title: "Terra - VMZ",
 					tooltipText:
-						"Card with the description of the planet Uranus."
+						"Terra traz uma mistura de rap consciente e melódico, com reflexões sobre nosso papel no planeta e como podemos nos conectar mais profundamente com o mundo ao nosso redor.",
 				},
 				{
-					image: "./img/Neptune.png",
-					alt: "Image of Neptune in a cartoon style.",
-					id: "Neptune",
-					arialabel:
-						"Card with the description of the planet Neptune.",
-					title: "Card with the description of the planet Neptune.",
+					image: "./img/Mars.png",
+					alt: "Imagem de cartoon de Marte",
+					id: "Marte",
+					arialabel: "Card com a descrição da música Marte.",
+					title: "Marte - VMZ",
 					tooltipText:
-						"Card with the description of the planet Neptune."
-				}
+						"Marte é uma música energética e cheia de atitude, com influências de rap e trap, abordando a força interior, a batalha pessoal e a superação de obstáculos.",
+				},
 			];
 
 			const container = document.getElementById("cards-container");
+
 			cardData.forEach((data) => {
-				// wrapper for card and tooltip
+				// Wrapper for card and tooltip
 				const wrapper = document.createElement("div");
 				wrapper.classList.add(
 					"relative",
@@ -310,7 +319,7 @@
 				);
 				card.id = data.id;
 				card.setAttribute("aria-label", data.arialabel);
-				// tab focused
+				// Tab focused
 				card.setAttribute("tabindex", "0");
 				card.setAttribute("title", data.title);
 
@@ -326,7 +335,7 @@
 					"z-10"
 				);
 
-				//Card Description div
+				// Card Description div
 				const cardDescriptionDiv = document.createElement("div");
 				cardDescriptionDiv.classList.add(
 					"from-dark",
@@ -343,6 +352,7 @@
 					"duration-300"
 				);
 
+				// Card Description Paragraph
 				const cardDescriptionParagraph = document.createElement("p");
 				cardDescriptionParagraph.classList.add(
 					"text-greenCL",
@@ -350,9 +360,7 @@
 					"font-semibold",
 					"p-8"
 				);
-				cardDescriptionParagraph.innerText = `Lorem ipsum dolor sit amet consectetur.
-Augue commodo at a gravida ipsum netus est amet dolor. Tempus proin diam
-mauris sed a molestie senectus enim donec.`;
+				cardDescriptionParagraph.innerHTML = data.tooltipText; // Insere a descrição da música no innerHTML
 
 				cardDescriptionDiv.appendChild(cardDescriptionParagraph);
 
@@ -378,15 +386,18 @@ mauris sed a molestie senectus enim donec.`;
 					"-translate-x-1/2",
 					"mt-10"
 				);
-				tooltip.innerText = data.tooltipText;
-				//________________
+				tooltip.innerText = data.arialabel; // Tooltip será o mesmo que o arialabel
+
+				// Append elements to the card
 				card.appendChild(img);
 				card.appendChild(cardDescriptionDiv);
 				wrapper.appendChild(card);
 				wrapper.appendChild(tooltip);
 
+				// Append wrapper to the container
 				container.appendChild(wrapper);
 			});
+
 			const menuBtn = document.getElementById("menu-btn");
 			const menu = document.getElementById("menu");
 			const menuIcon = document.getElementById("menu-icon");
