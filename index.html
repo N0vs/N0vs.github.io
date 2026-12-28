@@ -1,417 +1,361 @@
 <!DOCTYPE html>
 <html lang="en">
-	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<script src="https://cdn.tailwindcss.com"></script>
-		<script>
-			// Extend Tailwind Configuration
-			tailwind.config = {
-				theme: {
-					extend: {
-						dropShadow: {
-							planets: "0 10px 5px rgba(0, 0, 0, 0.70)",
-						},
-					},
-					colors: {
-						darkCL: "#1B1D1B",
-						"light-dark": "#242424",
-						cianCL: "#86FDE8",
-						greenCL: "#05F04B",
-						white: "#FFFFFF",
-					},
-					fontFamily: {
-						serif: ["Tahoma", "Verdana", "Arial"],
-					},
-				},
-			};
-		</script>
-		<title>06 Iann Biar</title>
-	</head>
-	<body class="p-0 m-0 text-base bg-darkCL font-serif font">
-		<div class="h-screen">
-			<header aria-label=" Cabeçalho do site, area do menu">
-				<div class="relative">
-					<!-- Btn Menu -->
-					<button
-						id="menu-btn"
-						aria-label="Menu alternavel"
-						aria-expanded="false"
-						,
-						class="p-2 md:hidden rounded-md focus:outline-none focus:ring focus:ring-light-cian focus:ring-offset-2 focus:ring-offset-dark transition duration-300">
-						<!-- SVG -->
-						<svg
-							id="menu-icon"
-							xmlns="http://www.w3.org/2000/svg"
-							class="h-6 w-6 text-greenCL"
-							fill="none"
-							viewBox="0 0 24 24"
-							stroke="currentColor"
-							stroke-width="2">
-							<path
-								stroke-linecap="round"
-								stroke-linejoin="round"
-								d="M4 6h16M4 12h16m-7 6h7" />
-						</svg>
-					</button>
-					<!-- Menu -->
-					<nav
-						id="menu"
-						class="hidden absolute top-12 left-0 w-full bg-dark shadow-lg z-50 md:block md:relative md:top-0 md:h-10 md:text-2 z-50"
-						aria-label="Navigation Menu">
-						<ul
-							class="flex flex-col md:flex-row md:items-center md:gap-4 p-4 md:p-0">
-							<li>
-								<a
-									href="#Plutao"
-									class="block text-greenCL hover:text-blue-500 focus:outline-none focus:ring focus:ring-light-cian focus:ring-offset-2 focus:ring-offset-dark transition duration-300"
-									aria-label="Link que redireciona o usuário para o card de Mercúrio.">
-									Plutão
-								</a>
-							</li>
-							<li>
-								<a
-									href="#Venus"
-									class="block text-greenCL hover:text-blue-500 focus:outline-none focus:ring focus:ring-light-cian focus:ring-offset-2 focus:ring-offset-dark transition duration-300"
-									aria-label="Link que redireciona o usuário para o card de Vênus.">
-									Vênus
-								</a>
-							</li>
-							<li>
-								<a
-									href="#Terra"
-									class="block text-greenCL hover:text-blue-500 focus:outline-none focus:ring focus:ring-light-cian focus:ring-offset-2 focus:ring-offset-dark transition duration-300"
-									aria-label="Link que redireciona o usuário para o card da Terra.">
-									Terra
-								</a>
-							</li>
-							<li>
-								<a
-									href="#Marte"
-									class="block text-greenCL hover:text-blue-500 focus:outline-none focus:ring focus:ring-light-cian focus:ring-offset-2 focus:ring-offset-dark transition duration-300"
-									aria-label="Link que redireciona o usuário para o card de Marte.">
-									Marte
-								</a>
-							</li>
-							<li>
-								<a
-									href="#Jupiter"
-									class="block text-greenCL hover:text-blue-500 focus:outline-none focus:ring focus:ring-light-cian focus:ring-offset-2 focus:ring-offset-dark transition duration-300"
-									aria-label="Link que redireciona o usuário para o card de Júpiter.">
-									Júpiter
-								</a>
-							</li>
-							<li>
-								<a
-									href="#Saturno"
-									class="block text-greenCL hover:text-blue-500 focus:outline-none focus:ring focus:ring-light-cian focus:ring-offset-2 focus:ring-offset-dark transition duration-300">
-									Saturno
-								</a>
-							</li>
-						</ul>
-					</nav>
-				</div>
-			</header>
-			<main
-				aria-label="Corpo da pagina.Primeiramente deverá aparecer um card de perfil, logo após, cards com 
-				imagens de planetas em cartoon e descrição de uma música do autro Vmz devem aparecer e por fim um video de uma música.">
-				<div class="flex flex-col gap-4">
-					<div
-						class="flex flex-col sm:flex-row items-center gap-4 p-4 bg-gray-100 rounded-lg shadow-md max-w-lg mx-auto mb-6 transition-transform transform hover:scale-105 focus-within:scale-105 hover:shadow-lg focus-within:shadow-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 cursor-pointer text-greenCL"
-						tabindex="0"
-						role="button"
-						aria-label="Profile">
-						<img
-							src="./img/perfil.jpg"
-							alt="Profile picture"
-							class="w-20 h-20 rounded-full border-2 border-gray-300 object-cover" />
-						<div class="text-center sm:text-left">
-							<h3 class="text-lg font-semibold text-gray-800">
-								Iann Bivar
-							</h3>
-							<p class="text-sm text-gray-600">
-								Olá, tenho 19 anos e sou um programador e vou
-								mostrar algumas músicas de um cantor, que gosto,
-								chamado Vmz do albúm:"Sistema Solar".
-							</p>
-						</div>
-					</div>
-					<div
-						class="flex flex-wrap justify-center gap-6"
-						id="cards-container">
-						<!-- cards -->
-					</div>
-					<div
-						class="bg-white mt-20 shadow-lg rounded-lg overflow-hidden transform hover:scale-105 transition-all duration-300 focus-within:ring-2 focus-within:ring-indigo-500 focus-within:outline-none max-w-6xl w-full mx-auto p-4"
-						tabindex="0"
-						aria-label="Card de vídeo do YouTube com legendas">
-						<!-- Youtube -->
-						<div
-							class="relative w-full"
-							style="padding-bottom: 56.25%">
-							<iframe
-								class="absolute inset-0 w-full h-full"
-								src="https://www.youtube.com/embed/7lTfFw0QgFY?list=PLX2SV1dRtv0icv3y6YPpMpQay919K0pjp&index=6&cc_load_policy=1&mute=1"
-								title="Video do YouTube"
-								allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-								allowfullscreen
-								style="filter: brightness(40%)"></iframe>
-						</div>
-						<div class="px-4 py-2">
-							<h2 class="text-lg font-semibold text-gray-800">
-								Vmz - Vênus
-							</h2>
-							<p class="text-sm text-gray-600">
-								ATENÇÃO - fortes flashes, luminosidade
-								diminuida.
-							</p>
-						</div>
-					</div>
-				</div>
-			</main>
-			<footer
-				class="bg-gray-800 text-white py-6 mt-36"
-				aria-label="Footer Navigation">
-				<div class="container mx-auto text-center">
-					<p class="text-sm">&copy; 2025 iannbivar00@gmail.com</p>
-					<div class="flex justify-center space-x-6 mt-4">
-						<a
-							href="#"
-							class="hover:text-blue-200 focus:outline-none focus:ring focus:ring-light-cian focus:ring-offset-2 focus:ring-offset-dark transition duration-300"
-							aria-label="Link that would redirect to the privacy policts page.">
-							Policts of privacy
-						</a>
-						<a
-							href="#"
-							class="hover:text-blue-400 focus:outline-none focus:ring focus:ring-light-cian focus:ring-offset-2 focus:ring-offset-dark transition duration-300"
-							aria-label="Link that would redirect to the Terms of Usage page.">
-							Terms of Usage
-						</a>
-						<a
-							href="#"
-							class="hover:text-blue-400 focus:outline-none focus:ring focus:ring-light-cian focus:ring-offset-2 focus:ring-offset-dark transition duration-300"
-							aria-label="Link that would redirect to the Contact page.">
-							Contact
-						</a>
-					</div>
-					<div class="flex justify-center space-x-4 mt-6">
-						<a
-							href="#"
-							class="hover:text-blue-400 focus:outline-none focus:ring focus:ring-light-cian focus:ring-offset-2 focus:ring-offset-dark transition duration-300"
-							aria-label="Icon of Twitter, should redirect the user to the twiiter of the page.">
-							<svg
-								xmlns="http://www.w3.org/2000/svg"
-								class="h-6 w-6"
-								fill="currentColor"
-								viewBox="0 0 24 24">
-								<path
-									d="M24 4.557a9.83 9.83 0 0 1-2.828.775A4.932 4.932 0 0 0 23.337 3a9.864 9.864 0 0 1-3.127 1.195A4.92 4.92 0 0 0 16.616 2c-2.72 0-4.924 2.202-4.924 4.917 0 .385.044.76.127 1.122-4.092-.205-7.719-2.168-10.148-5.144a4.822 4.822 0 0 0-.666 2.475c0 1.71.87 3.215 2.19 4.096a4.92 4.92 0 0 1-2.23-.616v.062c0 2.385 1.698 4.374 3.946 4.827a4.935 4.935 0 0 1-2.224.085 4.928 4.928 0 0 0 4.604 3.417A9.874 9.874 0 0 1 0 19.54a13.945 13.945 0 0 0 7.548 2.213c9.056 0 14.01-7.5 14.01-14 0-.213-.005-.426-.015-.637A10.025 10.025 0 0 0 24 4.557z" />
-							</svg>
-						</a>
-						<a
-							href="#"
-							class="hover:text-blue-400 focus:outline-none focus:ring focus:ring-light-cian focus:ring-offset-2 focus:ring-offset-dark transition duration-300"
-							aria-label="Icon of Instagram, should redirect the user to the Instagram of the page.">
-							<svg
-								xmlns="http://www.w3.org/2000/svg"
-								class="h-6 w-6"
-								fill="currentColor"
-								viewBox="0 0 24 24">
-								<path
-									d="M12 0c3.29 0 3.696.012 4.988.072 1.285.059 2.18.27 2.973.576a5.92 5.92 0 0 1 2.148 1.398 5.921 5.921 0 0 1 1.398 2.148c.306.793.517 1.688.576 2.973.06 1.292.072 1.698.072 4.988s-.012 3.696-.072 4.988c-.059 1.285-.27 2.18-.576 2.973a5.921 5.921 0 0 1-1.398 2.148 5.921 5.921 0 0 1-2.148 1.398c-.793.306-1.688.517-2.973.576-1.292.06-1.698.072-4.988.072s-3.696-.012-4.988-.072c-1.285-.059-2.18-.27-2.973-.576a5.921 5.921 0 0 1-2.148-1.398 5.921 5.921 0 0 1-1.398-2.148c-.306-.793-.517-1.688-.576-2.973C.012 15.696 0 15.29 0 12s.012-3.696.072-4.988c.059-1.285.27-2.18.576-2.973a5.921 5.921 0 0 1 1.398-2.148A5.92 5.92 0 0 1 4.194.072C4.987-.234 5.882-.445 7.167-.504 8.459-.564 8.865-.576 12-.576zm0 2.25c-3.248 0-3.637.011-4.914.07-.982.045-1.514.211-1.867.355-.478.187-.82.409-1.18.769a3.605 3.605 0 0 0-.769 1.18c-.144.353-.31.885-.355 1.867-.059 1.277-.07 1.666-.07 4.914s.011 3.637.07 4.914c.045.982.211 1.514.355 1.867.187.478.409.82.769 1.18.353.144.885.31 1.867.355 1.277.059 1.666.07 4.914.07s3.637-.011 4.914-.07c.982-.045 1.514-.211 1.867-.355.478-.187.82-.409 1.18-.769.144-.353.31-.885.355-1.867.059-1.277.07-1.666.07-4.914s-.011-3.637-.07-4.914c-.045-.982-.211-1.514-.355-1.867a3.605 3.605 0 0 0-.769-1.18 3.606 3.606 0 0 0-1.18-.769c-.353-.144-.885-.31-1.867-.355-1.277-.059-1.666-.07-4.914-.07zM12 5.822a6.178 6.178 0 1 0 6.178 6.178A6.184 6.184 0 0 0 12 5.822zm0 10.098a3.92 3.92 0 1 1 3.92-3.92 3.925 3.925 0 0 1-3.92 3.92zm5.406-9.725a1.45 1.45 0 1 0 1.45-1.45 1.45 1.45 0 0 0-1.45 1.45z" />
-							</svg>
-						</a>
-					</div>
-				</div>
-			</footer>
-		</div>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iann Bivar | Software developer: legacy modernisation and data integration</title>
+  <meta name="description" content="Iann Bivar is a software developer in Braga, Portugal, modernising legacy PHP systems and building reliable data integrations with PHP, Java and Kotlin.">
+  <link rel="canonical" href="https://n0vs.github.io/">
+  <meta name="theme-color" content="#121514">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://n0vs.github.io/">
+  <meta property="og:title" content="Iann Bivar | Software developer">
+  <meta property="og:description" content="I modernise legacy systems and build reliable data integrations.">
+  <meta property="og:image" content="https://n0vs.github.io/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Iann Bivar, software developer. I modernise legacy systems and build reliable data integrations.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&family=Atkinson+Hyperlegible+Next:wght@400;600&family=Martian+Mono:wdth,wght@75..112,400..500&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
 
-		<script>
-			const cardData = [
-				{
-					image: "./img/jupiter.png",
-					alt: "Imagem de cartoon de Júpiter",
-					id: "Jupiter",
-					arialabel: "Card com a descrição da música Júpiter.",
-					title: "Júpiter - VMZ",
-					tooltipText:
-						"Júpiter é uma faixa com elementos de rap e trap, abordando temas de ambição e a busca pelo sucesso, comparando com a grandeza do planeta Júpiter.",
-				},
-				{
-					image: "./img/plutao-removebg-preview.png",
-					alt: "Imagem de cartoon de Plutão",
-					id: "Plutao",
-					arialabel: "Card com a descrição da música Plutão.",
-					title: "Plutão - VMZ",
-					tooltipText:
-						"Plutão traz uma vibe introspectiva, com influências de rap alternativo, refletindo sobre sentimentos de exclusão e a solidão no processo de crescimento pessoal.",
-				},
-				{
-					image: "./img/saturn.png",
-					alt: "Imagem de cartoon de Saturno",
-					id: "Saturno",
-					arialabel: "Card com a descrição da música Saturno.",
-					title: "Saturno - VMZ",
-					tooltipText:
-						"Saturno traz uma sonoridade mais densa e energética, explorando temas de superação, responsabilidade e os desafios que a vida impõe.",
-				},
-				{
-					image: "./img/venus.png",
-					alt: "Imagem de cartoon de Vênus",
-					id: "Venus",
-					arialabel: "Card com a descrição da música Vênus.",
-					title: "Vênus - VMZ",
-					tooltipText:
-						"Vênus é uma música romântica com influências de R&B e trap, abordando relações amorosas, dúvidas e a busca por equilíbrio entre amor e dor.",
-				},
-				{
-					image: "./img/terra.webp",
-					alt: "Imagem de cartoon de Terra",
-					id: "Terra",
-					arialabel: "Card com a descrição da música Terra.",
-					title: "Terra - VMZ",
-					tooltipText:
-						"Terra traz uma mistura de rap consciente e melódico, com reflexões sobre nosso papel no planeta e como podemos nos conectar mais profundamente com o mundo ao nosso redor.",
-				},
-				{
-					image: "./img/Mars.png",
-					alt: "Imagem de cartoon de Marte",
-					id: "Marte",
-					arialabel: "Card com a descrição da música Marte.",
-					title: "Marte - VMZ",
-					tooltipText:
-						"Marte é uma música energética e cheia de atitude, com influências de rap e trap, abordando a força interior, a batalha pessoal e a superação de obstáculos.",
-				},
-			];
+<header class="site-header">
+  <div class="wrap site-header__in">
+    <a class="brand" href="#top">Iann Bivar</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#work">Selected Work</a></li>
+        <li><a href="#cabaz">Cabaz</a></li>
+        <li><a href="#process">AI Process</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="progress" aria-hidden="true"></div>
+</header>
 
-			const container = document.getElementById("cards-container");
+<main id="main" tabindex="-1">
 
-			cardData.forEach((data) => {
-				// Wrapper for card and tooltip
-				const wrapper = document.createElement("div");
-				wrapper.classList.add(
-					"relative",
-					"group",
-					"m-4",
-					"focus-within:ring-2",
-					"focus-within:ring-blue-500"
-				);
+  <!-- HERO -->
+  <section id="top" class="hero wrap" aria-labelledby="hero-title">
+    <div class="hero__copy">
+      <p class="label hero__id">Iann Bivar / Software Developer / Braga, Portugal</p>
+      <h1 id="hero-title">I modernise legacy systems and build reliable data integrations.</h1>
+      <p class="lead">Software developer specialising in PHP, Java and Kotlin, with experience in RESTful APIs, SQL/MySQL, Docker, Python automation and AI-assisted engineering workflows.</p>
+      <p class="actions">
+        <a class="btn btn--main" href="#work">Explore selected work</a>
+        <a class="btn" href="#cabaz">Discover Cabaz</a>
+      </p>
+    </div>
 
-				// Card element
-				const card = document.createElement("div");
-				card.classList.add(
-					"h-[500px]",
-					"w-[300px]",
-					"mx-auto",
-					"mt-24",
-					"relative",
-					"z-10",
-					"rounded-lg",
-					"bg-gradient-to-b",
-					"from-gray-800",
-					"to-gray-900",
-					"shadow-md",
-					"transition",
-					"duration-300",
-					"hover:scale-105",
-					"focus:outline-none",
-					"focus:ring-2",
-					"focus:ring-blue-500"
-				);
-				card.id = data.id;
-				card.setAttribute("aria-label", data.arialabel);
-				// Tab focused
-				card.setAttribute("tabindex", "0");
-				card.setAttribute("title", data.title);
+    <figure class="map">
+      <svg viewBox="0 0 440 428" role="img" aria-label="Simplified system map. An order event moves from a web application through an authenticated API to an ERP, Sage. The API also connects to a database and writes to a log.">
+        <g class="wire">
+          <path d="M105 88V118Q105 132 119 132H206Q220 132 220 146V178"/>
+          <path d="M180 250V281Q180 295 166 295H119Q105 295 105 309V340"/>
+          <path d="M260 250V281Q260 295 274 295H321Q335 295 335 309V340"/>
+          <path class="wire--dash" d="M262 178V146Q262 132 276 132H346Q360 132 360 118V88"/>
+        </g>
+        <g class="wire wire--live">
+          <path d="M105 88V118Q105 132 119 132H206Q220 132 220 146V178"/>
+          <path d="M260 250V281Q260 295 274 295H321Q335 295 335 309V340"/>
+        </g>
+        <circle class="packet packet--in" r="6"/>
+        <circle class="packet packet--out" r="6"/>
+        <g class="node"><rect x="20" y="24" width="170" height="64" rx="4"/><text x="105" y="61">Web application</text></g>
+        <g class="node node--soft node--log"><rect x="300" y="24" width="120" height="64" rx="4"/><text x="360" y="61">Logging</text></g>
+        <g class="node node--key"><rect x="125" y="178" width="190" height="72" rx="4"/><text x="220" y="210">API</text><text class="sub" x="220" y="232">authenticated</text></g>
+        <g class="node"><rect x="20" y="340" width="170" height="64" rx="4"/><text x="105" y="377">Database</text></g>
+        <g class="node"><rect x="250" y="340" width="170" height="64" rx="4"/><text x="335" y="368">ERP</text><text class="sub" x="335" y="389">Sage</text></g>
+        <text class="edge" x="112" y="153">order event</text>
+        <text class="edge" x="346" y="314">sync</text>
+      </svg>
+      <figcaption>
+        <span>Simplified illustration of an order reaching Sage</span>
+        <button class="text-btn" type="button" data-map-toggle hidden>Pause animation</button>
+      </figcaption>
+    </figure>
 
-				// Image element
-				const img = document.createElement("img");
-				img.src = data.image;
-				img.alt = data.alt;
-				img.classList.add(
-					"w-[14.75rem]",
-					"h-[14.75rem]",
-					"drop-shadow-planets",
-					"mx-auto",
-					"z-10"
-				);
+    <ul class="proof" aria-label="Key results">
+      <li><a href="#modernisation"><strong>70%</strong><span>overall platform performance improvement at Inforfast</span></a></li>
+      <li><a href="#modernisation"><strong>Under 3 seconds</strong><span>for previously slow or crashing dashboards and reports</span></a></li>
+      <li><a href="#migration"><strong>2 days</strong><span>for a subsequent comparable migration after the initial architecture and workflow were established</span></a></li>
+    </ul>
+  </section>
 
-				// Card Description div
-				const cardDescriptionDiv = document.createElement("div");
-				cardDescriptionDiv.classList.add(
-					"from-dark",
-					"to-light-dark",
-					"rounded-lg",
-					"bg-gradient-to-b",
-					"shadow-lg",
-					"max-h-[500px]",
-					"w-full",
-					"flex",
-					"flex-column",
-					"overflow-y-auto",
-					"transition",
-					"duration-300"
-				);
+  <!-- SELECTED WORK -->
+  <section id="work" class="section wrap" aria-labelledby="work-title">
+    <header class="section__head">
+      <h2 id="work-title">Selected professional work</h2>
+      <p class="lead">Modernising business-critical textile production software, improving performance and connecting operational systems.</p>
+    </header>
 
-				// Card Description Paragraph
-				const cardDescriptionParagraph = document.createElement("p");
-				cardDescriptionParagraph.classList.add(
-					"text-greenCL",
-					"text-left",
-					"font-semibold",
-					"p-8"
-				);
-				cardDescriptionParagraph.innerHTML = data.tooltipText; // Insere a descrição da música no innerHTML
+    <article id="modernisation" class="case case--split" aria-labelledby="c1">
+      <div class="case__text">
+        <h3 id="c1">Legacy modernisation and performance</h3>
+        <h4>Problem</h4>
+        <p>A legacy textile production application had slow dashboards and reports, ageing PHP code and a structure that was difficult for the team to understand and update.</p>
+        <h4>Actions</h4>
+        <ul class="list">
+          <li>Optimised SQL queries and added database indexes</li>
+          <li>Applied caching, hashing and serialisation</li>
+          <li>Migrated PHP 5.6 to PHP 8.3</li>
+          <li>Restructured the application into a modular monolith</li>
+          <li>Improved error handling, testing and maintainability</li>
+        </ul>
+      </div>
+      <div class="case__side">
+        <!-- MEDIA SLOT: PERFORMANCE_COMPARISON. See README to swap in a sanitised capture. -->
+        <figure class="frame" data-slot="PERFORMANCE_COMPARISON" data-reveal>
+          <div class="perf">
+            <p class="perf__row"><span class="perf__when">Before</span><span class="perf__bar perf__bar--old" aria-hidden="true"></span><span class="perf__val">Minutes, or a crash</span></p>
+            <p class="perf__row"><span class="perf__when">After</span><span class="perf__bar perf__bar--new" aria-hidden="true"></span><span class="perf__val">Under 3 seconds</span></p>
+          </div>
+          <figcaption><span class="slot">PERFORMANCE_COMPARISON</span> Placeholder: report and dashboard load times, bars not to scale. A sanitised before-and-after capture will go here.</figcaption>
+        </figure>
+        <h4>Results</h4>
+        <ul class="list list--results">
+          <li><strong>70% overall platform performance improvement</strong></li>
+          <li>Reports and dashboards that previously took minutes or crashed now load in under three seconds, with or without filters</li>
+          <li>Improved code organisation, team understanding and update times</li>
+        </ul>
+      </div>
+      <ul class="chips" aria-label="Technologies"><li>PHP</li><li>SQL</li><li>MySQL</li><li>JavaScript</li><li>Modular Monolith</li><li>Performance Optimisation</li></ul>
+    </article>
 
-				cardDescriptionDiv.appendChild(cardDescriptionParagraph);
+    <article id="integrations" class="case" aria-labelledby="c2">
+      <h3 id="c2">ERP integrations and operational reliability</h3>
+      <!-- MEDIA SLOT: INTEGRATION_ARCHITECTURE -->
+      <figure class="frame diagram" data-slot="INTEGRATION_ARCHITECTURE" data-reveal>
+        <svg class="diagram__wide" viewBox="0 0 960 340" role="img" aria-label="Integration diagram. The website sends orders to an authenticated API running in Docker. The API connects to Sage, a second ERP and a database, and writes to a log.">
+          <g class="wire"><path class="wire--on" d="M190 165H330"/><path class="wire--on" d="M540 145H636Q650 145 650 131V89Q650 75 664 75H760"/><path d="M540 185H636Q650 185 650 199V241Q650 255 664 255H760"/><path class="wire--dash" d="M435 110V68"/><path d="M435 220V272"/></g>
+          <g class="node"><rect x="20" y="130" width="170" height="70" rx="4"/><text x="105" y="170">Website</text></g>
+          <g class="node node--key"><rect x="330" y="110" width="210" height="110" rx="4"/><text x="435" y="160">Authenticated API</text><text class="sub" x="435" y="184">REST, JSON, Docker</text></g>
+          <g class="node node--soft"><rect x="345" y="12" width="180" height="56" rx="4"/><text x="435" y="45">Logging</text></g>
+          <g class="node"><rect x="345" y="272" width="180" height="56" rx="4"/><text x="435" y="305">Database</text></g>
+          <g class="node"><rect x="760" y="40" width="180" height="70" rx="4"/><text x="850" y="80">Sage</text></g>
+          <g class="node"><rect x="760" y="220" width="180" height="70" rx="4"/><text x="850" y="260">Second ERP</text></g>
+          <text class="edge" x="232" y="153">orders</text><text class="edge" x="666" y="63">send, sync</text><text class="edge" x="666" y="243">REST</text>
+        </svg>
+        <svg class="diagram__tall" viewBox="0 0 340 452" role="img" aria-label="Integration diagram. The website sends orders to an authenticated API running in Docker. The API connects to Sage, a second ERP and a database, and writes to a log.">
+          <g class="wire"><path class="wire--on" d="M170 66V126"/><path class="wire--dash" d="M85 206V266"/><path d="M255 206V266"/><path d="M170 346Q170 360 184 360H241Q255 360 255 374V386"/><path class="wire--on" d="M170 206V346Q170 360 156 360H99Q85 360 85 374V386"/></g>
+          <g class="node"><rect x="85" y="10" width="170" height="56" rx="4"/><text x="170" y="43">Website</text></g>
+          <g class="node node--key"><rect x="50" y="126" width="240" height="80" rx="4"/><text x="170" y="162">Authenticated API</text><text class="sub" x="170" y="184">REST, JSON, Docker</text></g>
+          <g class="node node--soft"><rect x="10" y="266" width="150" height="56" rx="4"/><text x="85" y="299">Logging</text></g>
+          <g class="node"><rect x="180" y="266" width="150" height="56" rx="4"/><text x="255" y="299">Database</text></g>
+          <g class="node"><rect x="10" y="386" width="150" height="56" rx="4"/><text x="85" y="419">Sage</text></g>
+          <g class="node"><rect x="180" y="386" width="150" height="56" rx="4"/><text x="255" y="419">Second ERP</text></g>
+          <text class="edge" x="180" y="100">orders</text>
+        </svg>
+        <figcaption><span class="slot">INTEGRATION_ARCHITECTURE</span> Placeholder: simplified draft, to be replaced by the final architecture diagram.</figcaption>
+      </figure>
+      <h4>Actions</h4>
+      <ul class="list list--cols">
+        <li>Developed RESTful integrations with Sage and another ERP</li>
+        <li>Built a Docker-based API that sends and synchronises website orders with Sage</li>
+        <li>Implemented API authentication and logging</li>
+        <li>Performed database migrations and recovery procedures</li>
+        <li>Restored and updated data affected by corruption or loss following power outages</li>
+        <li>Automated recurring monitoring with Python scripts and cron jobs</li>
+      </ul>
+      <ul class="chips" aria-label="Technologies"><li>REST APIs</li><li>JSON</li><li>Sage</li><li>ERP Integration</li><li>Docker</li><li>Python</li><li>Cron</li><li>SQL/MySQL</li></ul>
+    </article>
 
-				// Tooltip
-				const tooltip = document.createElement("div");
-				tooltip.classList.add(
-					"relative",
-					"invisible",
-					"opacity-0",
-					"group-hover:visible",
-					"group-hover:opacity-100",
-					"focus:visible",
-					"transition",
-					"duration-300",
-					"bg-gray-800",
-					"text-white",
-					"text-sm",
-					"py-2",
-					"px-4",
-					"rounded",
-					"bottom-full",
-					"left-1/2",
-					"-translate-x-1/2",
-					"mt-10"
-				);
-				tooltip.innerText = data.arialabel; // Tooltip será o mesmo que o arialabel
+    <article id="migration" class="case" aria-labelledby="c3">
+      <div class="case__intro">
+        <div>
+          <p class="case__kind">Repeatable modular-monolith migration</p>
+          <h3 id="c3">From an initial modernisation to a repeatable two-day rollout.</h3>
+        </div>
+        <p>The initial PHP and modular-monolith migration took up to two months. For a subsequent comparable client migration, Iann applied the established architecture and an AI-assisted development workflow. On day one, the code and database were migrated. On day two, the new version was enabled alongside the old version for testing and client validation. The legacy version was shut down only after the new version had been proven and accepted.</p>
+      </div>
+      <figure class="rollout" data-reveal>
+        <ol class="rollout__days">
+          <li><strong>Day 1</strong><span>Code and database migration</span></li>
+          <li><strong>Day 2</strong><span>Parallel operation, automated and manual testing, client validation, legacy decommissioning</span></li>
+        </ol>
+        <div class="tracks" aria-hidden="true">
+          <div class="track"><span class="track__name">Legacy version</span><div class="track__lane"><i class="bar bar--old">In use</i><b>Off</b></div></div>
+          <div class="track"><span class="track__name">New version</span><div class="track__lane"><i class="bar bar--prep">Migrating</i><i class="bar bar--new">In parallel</i></div></div>
+        </div>
+        <figcaption>The result reflects prior architectural work, a repeatable process and AI-assisted engineering. It was not an autonomous AI migration.</figcaption>
+      </figure>
+    </article>
+  </section>
 
-				// Append elements to the card
-				card.appendChild(img);
-				card.appendChild(cardDescriptionDiv);
-				wrapper.appendChild(card);
-				wrapper.appendChild(tooltip);
+  <!-- CABAZ -->
+  <section id="cabaz" class="cabaz" aria-labelledby="cabaz-title">
+    <div class="wrap">
+      <div class="cabaz__top">
+        <div class="cabaz__copy">
+          <p class="label">Personal project / In development</p>
+          <h2 id="cabaz-title">Cabaz</h2>
+          <p class="cabaz__tag">A shared, gamified household inventory and grocery-planning app.</p>
+          <p>Cabaz helps households understand what they have at home, what is running out and what needs to be purchased before a planned supermarket visit. It combines Android development, a Kotlin/Ktor backend and purchase-pattern analysis.</p>
+          <ul class="chips" aria-label="Technologies"><li>Kotlin</li><li>Android</li><li>Ktor</li><li>REST API</li><li>VPS</li><li>Pattern Recognition</li><li>Data-Driven Recommendations</li></ul>
+        </div>
+        <!-- MEDIA SLOTS: replace each .shot__empty with the linked image shown in README -->
+        <div class="phones" data-reveal>
+          <figure class="shot shot--side" data-slot="SHOPPING_SCHEDULE">
+            <div class="shot__empty"><span class="slot">SHOPPING_<wbr>SCHEDULE</span></div>
+            <figcaption>Scheduled supermarket trip and shared items. Screenshot to come.</figcaption>
+          </figure>
+          <figure class="shot shot--main" data-slot="HOUSEHOLD_STOCK">
+            <div class="shot__empty"><span class="slot">HOUSEHOLD_<wbr>STOCK</span></div>
+            <figcaption>Current inventory and low-stock states. Screenshot to come.</figcaption>
+          </figure>
+          <figure class="shot shot--side" data-slot="PRICE_COMPARISON">
+            <div class="shot__empty"><span class="slot">PRICE_<wbr>COMPARISON</span></div>
+            <figcaption>The same item across different supermarkets. Screenshot to come.</figcaption>
+          </figure>
+        </div>
+      </div>
 
-				// Append wrapper to the container
-				container.appendChild(wrapper);
-			});
+      <h3>What it does</h3>
+      <ul class="features">
+        <li>Shared household stock tracking</li>
+        <li>Scheduled supermarket trips</li>
+        <li>Household item additions and notifications</li>
+        <li>Low-stock suggestions and alerts</li>
+        <li>Item price tracking and comparison across supermarkets</li>
+        <li>Recurring purchase-pattern detection</li>
+        <li>Suggested shopping lists and schedules</li>
+        <li>Manually created lists and custom patterns</li>
+      </ul>
 
-			const menuBtn = document.getElementById("menu-btn");
-			const menu = document.getElementById("menu");
-			const menuIcon = document.getElementById("menu-icon");
+      <div class="cabaz__more">
+        <div class="backend">
+          <h3>The backend</h3>
+          <p>A dedicated RESTful API built with Kotlin and Ktor and deployed on a VPS supports the mobile application and its backend operations.</p>
+          <figure data-slot="API_ARCHITECTURE">
+            <div class="flow">
+              <span class="flow__node">Android app</span>
+              <span class="flow__link" aria-hidden="true"></span>
+              <div class="flow__host"><span class="flow__hostname">VPS</span><span class="flow__node flow__node--key">Ktor API</span></div>
+              <span class="flow__link" aria-hidden="true"></span>
+              <span class="flow__node">Database</span>
+            </div>
+            <figcaption><span class="slot">API_ARCHITECTURE</span> Placeholder: simplified request flow, final diagram to come.</figcaption>
+          </figure>
+        </div>
+        <figure class="shot shot--wide" data-slot="PATTERN_SUGGESTIONS">
+          <div class="shot__empty"><span class="slot">PATTERN_<wbr>SUGGESTIONS</span></div>
+          <figcaption>Recurring purchases and suggested lists. Screenshot to come.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
 
-			menuBtn.addEventListener("click", () => {
-				// Menu visibility
-				menu.classList.toggle("hidden");
+  <!-- AI PROCESS -->
+  <section id="process" class="section wrap" aria-labelledby="process-title">
+    <header class="section__head">
+      <h2 id="process-title">A development process that learns from reviewed mistakes.</h2>
+      <p class="lead">Iann maintains a reusable AI skills repository and a structured workflow for applying AI assistance to software development. Reviewed errors and improved approaches are fed back into reusable guidance, making future work more consistent and repeatable.</p>
+    </header>
+    <div class="loop">
+      <svg class="loop__ring" viewBox="0 0 360 360" aria-hidden="true" focusable="false">
+        <circle class="loop__path" cx="180" cy="180" r="130"/>
+        <g class="loop__dir">
+          <path d="M-5-5 0 0-5 5" transform="translate(245 67.4) rotate(30)"/><path d="M-5-5 0 0-5 5" transform="translate(310 180) rotate(90)"/><path d="M-5-5 0 0-5 5" transform="translate(245 292.6) rotate(150)"/><path d="M-5-5 0 0-5 5" transform="translate(115 292.6) rotate(210)"/><path d="M-5-5 0 0-5 5" transform="translate(50 180) rotate(270)"/><path d="M-5-5 0 0-5 5" transform="translate(115 67.4) rotate(330)"/>
+        </g>
+        <g class="loop__stop is-on"><circle cx="180" cy="50" r="25"/><text x="180" y="56">1</text></g>
+        <g class="loop__stop"><circle cx="292.6" cy="115" r="25"/><text x="292.6" y="121">2</text></g>
+        <g class="loop__stop"><circle cx="292.6" cy="245" r="25"/><text x="292.6" y="251">3</text></g>
+        <g class="loop__stop"><circle cx="180" cy="310" r="25"/><text x="180" y="316">4</text></g>
+        <g class="loop__stop"><circle cx="67.4" cy="245" r="25"/><text x="67.4" y="251">5</text></g>
+        <g class="loop__stop"><circle cx="67.4" cy="115" r="25"/><text x="67.4" y="121">6</text></g>
+        <text class="loop__mid" x="180" y="177">Reusable</text><text class="loop__mid" x="180" y="199">skills</text>
+      </svg>
+      <!-- Native <details>: works without JavaScript -->
+      <ol class="stages">
+        <li><details name="stage" open><summary>Plan</summary><p>Scope the task and pick the reusable skills that apply to it.</p></details></li>
+        <li><details name="stage"><summary>AI-assisted implementation</summary><p>AI assists with the code, guided by those skills rather than one-off instructions. Changes are tracked in Git.</p></details></li>
+        <li><details name="stage"><summary>Automated and manual testing</summary><p>Automated and manual tests check the result, alongside human review.</p></details></li>
+        <li><details name="stage"><summary>Error review</summary><p>Errors are reviewed to understand what went wrong and which approach works better.</p></details></li>
+        <li><details name="stage"><summary>Update reusable skills</summary><p>Reviewed errors and improved approaches go back into the skills repository as guidance.</p></details></li>
+        <li><details name="stage"><summary>Apply to the next task</summary><p>The next task starts from the updated guidance, and the loop begins again.</p></details></li>
+      </ol>
+    </div>
+    <h3 class="principles__title">Supporting principles</h3>
+    <ul class="principles">
+      <li>Reusable skills instead of repeated one-off instructions</li>
+      <li>Error review and feedback-driven updates</li>
+      <li>Human review and testing</li>
+      <li>Git version control and code reviews</li>
+      <li>Client validation before production decommissioning</li>
+    </ul>
+  </section>
 
-				// change hamburguer
-				menuIcon.innerHTML = menu.classList.contains("hidden")
-					? '<path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16m-7 6h7" />'
-					: '<path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />';
-			});
-		</script>
-	</body>
+  <!-- TOOLKIT -->
+  <section id="toolkit" class="section wrap" aria-labelledby="toolkit-title">
+    <header class="section__head"><h2 id="toolkit-title">Technical toolkit</h2></header>
+    <div class="kit">
+      <div class="kit__row kit__row--lead"><h3>Primary languages</h3><ul class="chips"><li>PHP</li><li>Java</li><li>Kotlin</li></ul><p>See <a href="#modernisation">Modernisation</a> <a href="#cabaz">Cabaz</a></p></div>
+      <div class="kit__row"><h3>Additional languages</h3><ul class="chips"><li>JavaScript</li><li>Python</li><li>SQL</li><li>C#</li></ul><p>See <a href="#modernisation">Modernisation</a> <a href="#integrations">Integrations</a></p></div>
+      <div class="kit__row"><h3>Data and integration</h3><ul class="chips"><li>RESTful APIs</li><li>JSON</li><li>Ktor</li><li>API Authentication</li><li>API Logging</li><li>ERP Integration</li><li>Sage</li><li>SQL/MySQL</li><li>Database Migrations</li><li>Data Recovery</li></ul><p>See <a href="#integrations">Integrations</a> <a href="#cabaz">Cabaz</a></p></div>
+      <div class="kit__row"><h3>Architecture and performance</h3><ul class="chips"><li>Modular Monolith</li><li>Legacy Modernisation</li><li>Indexing</li><li>Query Optimisation</li><li>Caching</li><li>Hashing</li><li>Serialisation</li></ul><p>See <a href="#modernisation">Modernisation</a> <a href="#migration">Migration</a></p></div>
+      <div class="kit__row"><h3>Operations and quality</h3><ul class="chips"><li>Docker</li><li>VPS Deployment</li><li>Python Automation</li><li>Cron</li><li>Monitoring</li><li>Automated Testing</li><li>Manual Testing</li><li>Git</li><li>Code Reviews</li><li>Agile Practices</li></ul><p>See <a href="#integrations">Integrations</a> <a href="#process">AI Process</a></p></div>
+      <div class="kit__row"><h3>Mobile and frontend</h3><ul class="chips"><li>Android</li><li>React</li><li>HTML</li><li>CSS</li></ul><p>See <a href="#cabaz">Cabaz</a></p></div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section wrap" aria-labelledby="exp-title">
+    <header class="section__head"><h2 id="exp-title">Experience and education</h2></header>
+    <div class="history">
+      <div>
+        <h3>Professional experience</h3>
+        <ol class="timeline">
+          <li><p class="when">July 2025 - December 2026</p><h4>Software Developer</h4><p>Inforfast</p></li>
+          <li><p class="when">2023</p><h4>Software Developer Intern</h4><p>Marques Balanças, four-month curricular internship</p></li>
+        </ol>
+      </div>
+      <div>
+        <h3>Education</h3>
+        <ol class="timeline">
+          <li><p class="when when--tbd">Dates to be added</p><h4>Specialist Technician in Information Systems Technologies and Programming</h4><p>IEFP, completed</p></li>
+          <li><h4>Mobile Applications</h4><p>IPCA. Completed one year of a two-year programme; did not complete the qualification</p></li>
+          <li><p class="when when--tbd">Dates to be added</p><h4>Technical Course in Management and Programming of Computer Systems</h4><p>Alberto Sampaio</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT + CONTACT -->
+  <section id="about" class="section wrap about" aria-labelledby="about-title">
+    <h2 id="about-title">About</h2>
+    <p>Based in Braga, Portugal, Iann is a software developer who enjoys modernising existing systems, connecting applications and turning recurring operational problems into useful software. His main languages are PHP, Java and Kotlin, with additional experience in JavaScript, Python, SQL and C#. He is particularly interested in backend development, data integration and practical uses of AI-assisted engineering.</p>
+  </section>
+
+  <section id="contact" class="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <h2 id="contact-title">Contact</h2>
+      <p class="contact__mail"><a href="mailto:iannbivar00@gmail.com">iannbivar00@<wbr>gmail.com</a></p>
+      <p class="actions">
+        <a class="btn btn--main" href="mailto:iannbivar00@gmail.com">Write an email</a>
+        <button class="btn" type="button" data-copy="iannbivar00@gmail.com" hidden>Copy email address</button>
+        <span class="copy-status" role="status"></span>
+      </p>
+      <!-- Add LinkedIn and GitHub rows here only when their URLs are ready. -->
+      <dl class="contact__facts">
+        <div><dt>Location</dt><dd>Braga, Portugal</dd></div>
+        <div><dt>Portfolio</dt><dd><a href="https://n0vs.github.io/">n0vs.github.io</a></dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer wrap"><p>© 2026 Iann Bivar</p><a href="#top">Back to top</a></footer>
+</body>
 </html>
